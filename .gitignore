@@ -1,0 +1,16 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Runtime artifacts
+chroma_db/
+evaluation_history.db
+streamlit.log
+.ocr_cache/
+
+# OS/editor noise
+.DS_Store

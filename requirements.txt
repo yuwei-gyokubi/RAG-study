@@ -1,0 +1,15 @@
+streamlit
+pypdf
+pymupdf
+chromadb
+openai
+google-genai
+python-dotenv
+tiktoken
+requests
+pandas
+huggingface_hub
+fsspec
+pyarrow
+cryptography
+datasets
